@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contact Gina Escalante about internships, entry-level roles, or project collaboration using the form or email link.">
+    <meta name="keywords" content="Gina Escalante, portfolio, computer science, web development, SQL, Python, Arizona State University, contact, email">
+    <meta name="author" content="Gina Escalante">
+    <title>Contact | Gina Escalante</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="site-header">
+        <h1>Gina Escalante</h1>
+        <p>Computer Science Student | Aspiring Software Professional</p>
+    </header>
+
+    <nav class="site-nav" aria-label="Main navigation">
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="skills.html">Skills</a></li>
+            <li><a href="contact.html" aria-current="page">Contact</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section class="content-card">
+            <img class="page-image" src="images/contact.svg" alt="Illustration of an envelope">
+            <h2>Contact Me</h2>
+            <p>
+                I would love to hear from you, whether you have a question about my
+                work or an opportunity you would like to discuss. Fill out the form
+                below, or send me an email directly at
+                <a href="mailto:your-email@example.com">your-email@example.com</a>.
+            </p>
+        </section>
+
+        <section class="content-card">
+            <h2>Send a Message</h2>
+            <form action="#" method="post">
+                <div class="form-row">
+                    <label for="name">Your name</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+                <div class="form-row">
+                    <label for="email">Your email</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                <div class="form-row">
+                    <label for="topic">Reason for contacting</label>
+                    <select id="topic" name="topic">
+                        <option value="opportunity">Job or internship opportunity</option>
+                        <option value="project">Question about a project</option>
+                        <option value="other">Something else</option>
+                    </select>
+                </div>
+                <div class="form-row">
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" rows="5" required></textarea>
+                </div>
+                <button type="submit" class="button">Send message</button>
+            </form>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <p>&copy; 2026 Gina Escalante. All rights reserved.</p>
+        <p><a href="mailto:your-email@example.com">Email Gina</a> |
+           <a href="https://www.asu.edu" target="_blank" rel="noopener noreferrer">Arizona State University</a></p>
+    </footer>
+</body>
+</html>
